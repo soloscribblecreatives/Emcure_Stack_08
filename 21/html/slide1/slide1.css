@@ -22,26 +22,38 @@
 
 .s2 {
 	position: absolute;
-  left: 328px;
-  top: 335px;
-  width: 476px;
-  height: 235px;
-	animation: fadeInRight 0.5s;
+  left: 200px;
+  top: 586px;
+  width: 65px;
+  height: 102px;
+	animation: zoomIn 0.5s;
 	animation-delay: 0.2s;
 	animation-fill-mode: both;
+	transform-origin: bottom;
 	z-index: 5;
 }
 
 .s3 {
   position: absolute;
-  left: 330px;
-  top: 608px;
-  width: 519px;
-  height: 105px;
+  left: 250px;
+  top: 363px;
+  width: 680px;
+  height: 185px;
   	animation: zoomIn 0.5s;
 	animation-delay: 0.7s;
 	animation-fill-mode: both;
-	transform-origin: left;
+  z-index: 5;
+}
+
+.s4 {
+  position: absolute;
+  left: 427px;
+  top: 596px;
+  width: 326px;
+  height: 119px;
+  	animation: zoomIn 0.5s;
+	animation-delay: 1s;
+	animation-fill-mode: both;
   z-index: 5;
 }
 

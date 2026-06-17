@@ -22,22 +22,96 @@
 
 .s2 {
 	position: absolute;
-  left: 267px;
-  top: 447px;
-  width: 646px;
-  height: 208px;
-	animation: fadeInDown 0.5s;
+  left: 191px;
+  top: 380px;
+  width: 182px;
+  height: 196px;
+	animation: zoomIn 0.5s;
 	animation-delay: 0.2s;
+	animation-fill-mode: both;
+	z-index: 10;
+}
+
+.s3 {
+	position: absolute;
+  left: 452px;
+  top: 363px;
+  width: 250px;
+  height: 213px;
+	animation: zoomIn 0.5s;
+	animation-delay: 0.5s;
 	animation-fill-mode: both;
 	z-index: 5;
 }
 
-@keyframes rotateInLoop {
-	0%  {
-		-webkit-transform: rotate(0deg);
+.s4 {
+	position: absolute;
+  left: 781px;
+  top: 356px;
+  width: 208px;
+  height: 220px;
+	animation: zoomIn 0.5s;
+	animation-delay: 0.8s;
+	animation-fill-mode: both;
+	z-index: 5;
+}
+
+.s5 {
+	position: absolute;
+  left: 239px;
+  top: 619px;
+  width: 677px;
+  height: 82px;
+	animation: fadeInUp 0.5s;
+	animation-delay: 1.3s;
+	animation-fill-mode: both;
+	z-index: 5;
+}
+
+
+@keyframes revealHorizontalRight {
+  0% {
+    clip: rect(0px,0px,100px,0px);
+	opacity: 1;
+  }
+  
+  100% {
+    clip: rect(0px,700px,100px,0px);
+	opacity: 1;
+  }
+}
+
+
+@keyframes rotateLeft {
+  0% {
+   transform: rotate3d(0, 0, 1, -16deg);
+  }
+  
+  100% {
+   transform: rotate3d(0, 0, 1, 10deg);
+  }
+}
+
+@keyframes rotateRight {
+  0% {
+   transform: rotate3d(0, 0, 1, 16deg);
+  }
+  
+  100% {
+   transform: rotate3d(0, 0, 1, -10deg);
+  }
+}
+
+
+@keyframes stampIn {
+	0%	{
+		transform-origin: 50% 50%;
+		transform: scale(3);
+		opacity: 0;
 	}
 	100%	{
-		-webkit-transform: rotate(359deg);
+		transform: scale(1);
+		opacity: 1;
 	}
 }
 
@@ -95,10 +169,10 @@
 
 .hit_pop3 {
 	position: absolute;
-  left: 239px;
-  top: 532px;
-  width: 701px;
-  height: 153px;
+  left: 755px;
+  top: 666px;
+  width: 151px;
+  height: 109px;
 	z-index: 10;
 }
 
